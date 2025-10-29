@@ -1,50 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us</title>
-  <style>
-    /* Responsive iframe style */
-    .iframe-wrapper {
-      position: relative;
-      width: 100%;
-      padding-bottom: 56.25%;
-      height: 0;
-    }
-    .iframe-wrapper iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframe Lesson</title>
 </head>
 <body>
-  <h1>Contact Our Team</h1>
-  <p>We’d love to hear from you! Visit our office or watch the video below.</p>
+    <h2>Welcome to Our Website</h2>
 
-  <h2>Our Location</h2>
-  <div class="iframe-wrapper">
-    <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy" title="Our Office Map"></iframe>
-  </div>
+    <h3>My Favorite Youtube videos</h3>
 
-  <h2>Who We Are</h2>
-  <div class="iframe-wrapper">
-    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Company Intro Video" allowfullscreen></iframe>
-  </div>
+    <iframe src="https://youtube.com/embed/aRHTs8Xj2nA" frameborder="0" title="My Favorite web development video" width="800px" height="600px" allowfullscreen></iframe>
 
-  <h2>Contact Form</h2>
-  <form>
-    <label>Name:</label><br>
-    <input type="text" required><br>
-    <label>Email:</label><br>
-    <input type="email" required><br>
-    <label>Message:</label><br>
-    <textarea rows="4"></textarea><br>
-    <button type="submit">Send Message</button>
-  </form>
+    <h2>Our Home Town Google map</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1020805.8446386311!2d29.88043595!3d-1.9436567500000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c29654e73840e3%3A0x7490b026cbcca103!2sRwanda!5e0!3m2!1sen!2srw!4v1761293007977!5m2!1sen!2srw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" frameborder="0"></iframe>
+
+
+    <h2>SrcDoc Iframe</h2>
+    <iframe srcdoc="Hello Welcome to Our Iframe This is srcDoc" frameborder="0" height="200px" width="100%"></iframe>
 </body>
 </html>
